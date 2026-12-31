@@ -1,0 +1,4 @@
+.rdlfw-label{display:flex;align-items:center;gap:.5em;margin:.75em 0;padding:.6em .8em;border:1px solid #dcdcde;border-radius:6px;background:#f6f7f7;color:#1d2327;font-size:.95em;line-height:1.4}
+.rdlfw-label--compact{display:inline-flex;margin:.35em 0;padding:.35em .6em;font-size:.85em}
+.rdlfw-label__icon{display:inline-flex;flex:0 0 auto;align-items:center;justify-content:center}
+.rdlfw-label__text{display:inline}
